@@ -31,3 +31,10 @@ Code wise, this package introduces and makes use of the PySide6 external library
 for creating and managing all GUI elements. That includes rthe ClientServicesWindow
 class to represent the main window for searching clients, and the ClientTransactionDialog,
 for completing a transaction on that account (withdraw/deposit).
+
+## Assignment 5
+This assignment included the addition of an executable .exe file to run the UI application developed for the last assignment.
+
+Additionally, it included the creation of an installer.exe to install the neccessary packages and dependencies to run the program in any windows environment. 
+
+Lastly, HTML for a developer focused documentation webpage was generated for the entire project source code. This HTML was generated using the third party python package sphinx and the Read The Docs sphinx theme. This documentation was generated using the docstrings and typehinting done throughout the project.
