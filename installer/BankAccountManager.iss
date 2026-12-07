@@ -16,7 +16,7 @@
 [Setup]
 ; NOTE: The value of AppId uniquely identifies this application. Do not use the same AppId value in installers for other applications.
 ; (To generate a new GUID, click Tools | Generate GUID inside the IDE.)
-AppId={{CAC468CF-781F-4728-8E24-8E554FBBBB91}
+AppId={{FA157FB0-C234-496A-9C5A-79AC29CFF7D2}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 ;AppVerName={cm:NameAndVersion,{#EscapeConstArgument(MyAppName)},{#EscapeConstArgument(MyAppVersion)}}
@@ -35,13 +35,13 @@ ArchitecturesInstallIn64BitMode=x64compatible
 ;SetupArchitecture=x64
 ChangesAssociations=yes
 DisableProgramGroupPage=yes
-LicenseFile=C:\Users\CodXb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\installer\license.txt
-InfoBeforeFile=C:\Users\CodXb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\installer\before.txt
-InfoAfterFile=C:\Users\CodXb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\installer\after.txt
+LicenseFile=C:\Users\codxb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\installer\license.txt
+InfoBeforeFile=C:\Users\codxb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\installer\before.txt
+InfoAfterFile=C:\Users\codxb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\installer\after.txt
 ; Remove the following line to run in administrative install mode (install for all users).
 PrivilegesRequired=lowest
-OutputDir=C:\Users\CodXb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\installer
-OutputBaseFilename=BankAccount_Manager_Installer
+OutputDir=C:\Users\codxb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\installer
+OutputBaseFilename=BankAccount Manager Installer
 SolidCompression=yes
 WizardStyle=modern dynamic
 
@@ -52,8 +52,8 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
-Source: "C:\Users\CodXb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\build\main\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
-Source: "C:\Users\CodXb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "C:\Users\codxb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\dist\main\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "C:\Users\codxb\Documents\rrc-polytech\semester-2\COMP-2327\course-assignments\dist\main\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 ; NOTE: Don't use "Flags: ignoreversion" on any shared system files.
 
 [Registry]
